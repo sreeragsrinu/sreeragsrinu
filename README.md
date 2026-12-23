@@ -1,16 +1,23 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/banner_lime_ai.png" alt="Sreerag - Data Science, Analytics and AI" width="100%" />
+</p>
 
-<!--
-**sreeragsrinu/sreeragsrinu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./assets/technical_skills_banner.png" alt="Technical Skills" width="100%" />
+</p>
 
-Here are some ideas to get you started:
+<!-- CONTRIBUTION SNAKE -->
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2 align="center">🐍 Contribution </h2>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/sreeragsrinu/sreeragsrinu/output/github-snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <img src="./assets/message_banner.png" alt="Let's turn data into decisions" width="100%" />
+</p>
